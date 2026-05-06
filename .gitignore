@@ -1,0 +1,5 @@
+# Ignore the compiled binary
+uart_test
+
+# Ignore object files (if you ever add them)
+*.o
